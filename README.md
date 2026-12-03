@@ -1,6 +1,6 @@
 # Vext
 
-Vext é o ecossistema de extensões do Vectora: o contrato que uma extensão
+Vext é o ecossistema de extensões da Vectora: o contrato que uma extensão
 cumpre, os SDKs para escrevê-la e as extensões oficiais construídas sobre ele.
 O host que carrega e isola as extensões vive no repositório do app; aqui ficam
 as partes que a comunidade usa para criar extensões.
@@ -24,7 +24,7 @@ as partes que a comunidade usa para criar extensões.
 Quando funcionais, os SDKs implementarão o mesmo contrato (manifesto da
 extensão e protocolo JSON-RPC entre extensão e host) e terão versões alinhadas.
 O bootstrap `0.0.1` não implementa esse contrato; a publicação funcional depende
-da estabilização do host no Vectora.
+da estabilização do host na Vectora.
 
 ## Como uma extensão funciona
 
