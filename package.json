@@ -2,7 +2,7 @@
   "name": "vext",
   "version": "0.1.0",
   "private": true,
-  "description": "Ecossistema de extensões do Vectora: contrato, SDKs e extensões oficiais.",
+  "description": "Ecossistema de extensões da Vectora: contrato, SDKs e extensões oficiais.",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",

@@ -1,6 +1,6 @@
 # Diretrizes para agentes: Vext
 
-Vext é o ecossistema de extensões do Vectora: contrato (manifesto e protocolo
+Vext é o ecossistema de extensões da Vectora: contrato (manifesto e protocolo
 JSON-RPC), SDKs em TypeScript (npm, `@vext/*`) e Python (PyPI) e extensões
 oficiais. O host que carrega e isola extensões vive no repositório do app. A
 visão geral, a estrutura e os comandos estão no [README](README.md).
