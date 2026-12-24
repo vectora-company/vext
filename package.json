@@ -1,5 +1,5 @@
 {
-  "name": "vext",
+  "name": "@vectora-ai/vext",
   "version": "0.1.0",
   "private": true,
   "description": "Ecossistema de extensões da Vectora: contrato, SDKs e extensões oficiais.",

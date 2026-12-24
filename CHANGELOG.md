@@ -1,3 +1,9 @@
+## [0.1.0] (2026-12-23)
+
+Esta versão move os pacotes npm do Vext para `@vectora-ai` e mantém os SDKs
+TypeScript e Python alinhados em versão. A API continua em bootstrap, sem uso
+funcional.
+
 ## [0.0.1] (2026-11-06)
 
 Esta seção reúne as alterações publicadas nesta versão.

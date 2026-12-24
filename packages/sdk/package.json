@@ -1,6 +1,6 @@
 {
   "name": "@vectora-ai/vext-sdk",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Alpha bootstrap for the future Vext extension SDK; no stable API yet.",
   "repository": {
     "type": "git",
@@ -27,10 +27,10 @@
   "types": "./dist/index.d.ts",
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "typecheck": "pnpm --filter @vext/json-rpc run build && tsc -p tsconfig.json --noEmit"
+    "typecheck": "pnpm --filter @vectora-ai/vext-json-rpc run build && tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@vext/json-rpc": "workspace:^"
+    "@vectora-ai/vext-json-rpc": "workspace:^"
   },
   "devDependencies": {
     "typescript": "5.9.3"

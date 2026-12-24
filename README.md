@@ -5,8 +5,8 @@ cumpre, os SDKs para escrevê-la e as extensões oficiais construídas sobre ele
 O host que carrega e isola as extensões vive no repositório do app; aqui ficam
 as partes que a comunidade usa para criar extensões.
 
-> Estado: alfa. Os pacotes `@vectora-ai/vext-sdk` e `vectora-extension-sdk` começam em
-> `0.0.1` apenas para registrar os nomes. Eles não oferecem uma API funcional;
+> Estado: alfa. Os pacotes `@vectora-ai/vext-sdk` e `vectora-extension-sdk` estão em
+> `0.1.0` apenas para registrar os nomes. Eles não oferecem uma API funcional;
 > não os use para construir extensões. O host e seus contratos seguem em
 > evolução e serão estabilizados antes de um SDK funcional.
 
@@ -23,7 +23,7 @@ as partes que a comunidade usa para criar extensões.
 
 Quando funcionais, os SDKs implementarão o mesmo contrato (manifesto da
 extensão e protocolo JSON-RPC entre extensão e host) e terão versões alinhadas.
-O bootstrap `0.0.1` não implementa esse contrato; a publicação funcional depende
+O bootstrap `0.1.0` não implementa esse contrato; a publicação funcional depende
 da estabilização do host na Vectora.
 
 ## Como uma extensão funciona
