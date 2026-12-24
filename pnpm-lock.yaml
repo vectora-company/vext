@@ -90,7 +90,7 @@ importers:
 
   packages/sdk:
     dependencies:
-      '@vext/json-rpc':
+      '@vectora-ai/vext-json-rpc':
         specifier: workspace:^
         version: link:../json-rpc
     devDependencies:

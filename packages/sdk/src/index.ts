@@ -10,14 +10,14 @@ export type {
   RpcResponse,
   RpcSuccess,
   RpcStreamChunk,
-} from "@vext/json-rpc";
+} from "@vectora-ai/vext-json-rpc";
 export {
   createCancel,
   createNotification,
   createRequest,
   isRpcRequest,
-} from "@vext/json-rpc";
-import { createRequest } from "@vext/json-rpc";
+} from "@vectora-ai/vext-json-rpc";
+import { createRequest } from "@vectora-ai/vext-json-rpc";
 
 export type VextRuntime = "node" | "python" | "none";
 

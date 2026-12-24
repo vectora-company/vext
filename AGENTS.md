@@ -1,7 +1,7 @@
 # Diretrizes para agentes: Vext
 
 Vext é o ecossistema de extensões da Vectora: contrato (manifesto e protocolo
-JSON-RPC), SDKs em TypeScript (npm, `@vext/*`) e Python (PyPI) e extensões
+JSON-RPC), SDKs em TypeScript (npm, `@vectora-ai/vext-*`) e Python (PyPI) e extensões
 oficiais. O host que carrega e isola extensões vive no repositório do app. A
 visão geral, a estrutura e os comandos estão no [README](README.md).
 
@@ -21,7 +21,7 @@ pre-commit run --all-files       # todos os hooks (lint, formato, tipos)
 - `schemas/`: fonte de verdade do contrato (manifesto e protocolo JSON-RPC). Os
   dois SDKs derivam dele; nenhum define tipo de contrato por conta própria.
 - `packages/`: SDK TypeScript, um pacote por responsabilidade, publicado como
-  `@vext/*`. Sem dependência de runtime que não seja necessária; nada importa o
+  `@vectora-ai/vext-*`. Sem dependência de runtime que não seja necessária; nada importa o
   código interno do app Vectora.
 - `python/`: SDK Python, mesmo contrato e mesma versão do TypeScript.
 - `extensions/`: extensões oficiais. Elas só usam a API pública dos SDKs, como

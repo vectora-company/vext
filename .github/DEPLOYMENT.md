@@ -12,7 +12,7 @@
 
 A tag só sai depois de a publicação npm passar e a publicação PyPI passar ou
 ser explicitamente desabilitada. Os SDKs compartilham a mesma versão. O primeiro
-`0.0.1` é o primeiro bootstrap sem API utilizável; o disparo manual existe para concluir
+`0.1.0` é o primeiro bootstrap sem API utilizável; o disparo manual existe para concluir
 essa publicação inicial depois que o PR chegar a `master`.
 
 ## Pré-requisitos do repositório
@@ -60,7 +60,7 @@ no PyPI, com o Environment `production`, e defina a variável de repositório
 Uma versão publicada no npm não deve ser removida. Para recuar:
 
 ```bash
-npm deprecate "@vext/pacote@X.Y.Z" "use X.Y.W"
+npm deprecate "@vectora-ai/vext-pacote@X.Y.Z" "use X.Y.W"
 ```
 
 e publique uma versão corrigida pelo pipeline. No PyPI, marque a versão como
